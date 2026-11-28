@@ -1,0 +1,29 @@
+# Virtual environment Python del progetto
+mq_ai_env/
+venv/
+env/
+.venv/
+
+# Byte-compiled / cache / build Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+dist/
+build/
+
+# File di log IBM MQ e log generici (evita di caricare dati sensibili o IP interni)
+AMQERR*.LOG
+*.log
+*.LOG
+
+# File temporanei e di sistema
+*.tmp
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# IDE / Editor
+.vscode/
+.idea/
