@@ -1,0 +1,28 @@
+AI & Diagnosi Avanzata dei Log IBM® MQ
+Copyright (c) 2026 Maurizio Delle Fratte
+
+This product includes software and references to technologies developed by third parties:
+
+1. IBM® and IBM® MQ
+   IBM and IBM MQ are registered trademarks of International Business Machines Corporation
+   in the United States, other countries, or both.
+   This project is an independent diagnostic support tool and is NOT affiliated with,
+   endorsed, sponsored, or approved by International Business Machines Corporation.
+
+2. Qwen & Qwen2.5-Coder
+   Developed by Alibaba Cloud.
+   Licensed under the Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+3. Ollama & ollama-python
+   Developed by Ollama (https://ollama.com / https://github.com/ollama/ollama-python).
+   Licensed under the MIT License.
+
+4. Third-Party Python Dependencies
+   - requests: Licensed under the Apache License, Version 2.0 (https://github.com/psf/requests).
+   - urllib3: Licensed under the MIT License (https://github.com/urllib3/urllib3).
+   - send2trash: Licensed under the BSD 3-Clause License (https://github.com/arsenetar/send2trash).
+
+Disclaimer:
+The software and any MQSC commands generated via local AI inference are provided "AS IS",
+without warranty of any kind. Always validate administrative commands with a certified
+middleware administrator before executing them in production IBM MQ environments.
