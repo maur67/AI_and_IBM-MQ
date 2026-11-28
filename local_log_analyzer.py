@@ -77,4 +77,3 @@ if __name__ == "__main__":
         print(f"LOG: {log_originale}")
         print(diagnosi_esaustiva_slm(log_originale))
         print("=" * 60)
-```[cite: 2]
