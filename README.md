@@ -5,6 +5,8 @@
 [![SLM: Qwen2.5-Coder](https://img.shields.io/badge/Ollama-qwen2.5--coder%3A0.5b-orange.svg)](https://ollama.com/library/qwen2.5-coder:0.5b)
 [![Platform: Linux](https://img.shields.io/badge/platform-Linux-lightgrey.svg)](https://www.kernel.org/)
 
+![AI and IBM-MQ Cover](./assets/AI_and_IBM-MQ.jpg)
+
 > **Operational Manual and Technical Guide for Middleware Infrastructure**  
 > **Author:** Maurizio Delle Fratte | **Version:** 2.0 | **Date:** November 2026
 
