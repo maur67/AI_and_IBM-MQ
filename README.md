@@ -104,6 +104,8 @@ pip install requests urllib3 ollama
 # Verify the environment
 python3 -c "import requests, urllib3, ollama, send2trash; print('Linux Setup: OK')"
 ```
+> [!Note}
+> ***WARNING: in this Lab, ollama Is invoked in http so beware it is not a secure protocol***
 
 ---
 
@@ -211,7 +213,6 @@ source mq_ai_env/bin/activate
 # 3. Run the local analysis
 python3 local_log_analyzer.py
 ```
-***WARNING: in this Lab, ollama Is invoked in http so beware it is not a secure protocol***
 
 
 ### Verified Output Example (`AMQ9209E`)
