@@ -104,8 +104,8 @@ pip install requests urllib3 ollama
 # Verify the environment
 python3 -c "import requests, urllib3, ollama, send2trash; print('Linux Setup: OK')"
 ```
-> [!Note}
-> ***WARNING: in this Lab, ollama Is invoked in http so beware it is not a secure protocol***
+> [!WARNING]
+> ### ***In this Lab, ollama Is invoked in http so beware it is not a secure protocol*** ### 
 
 ---
 
