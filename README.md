@@ -76,6 +76,15 @@ ollama pull qwen2.5-coder:0.5b
 ollama run qwen2.5-coder:0.5b "Analyze error AMQ9209E"
 ```
 
+> [!Note]
+> #### ***The official installation script 'install.sh' performs the following operations, among others:*** ####
+> #### ***1. Installs the Ollama binaries.*** ####
+> #### ***2. Creats the ollama system user.*** ####
+> #### ***3. Creats the ollama.service service.*** ####
+> #### ***4. Configurs the service to start automatically.*** ####
+> #### ***5. Starts the service through systemd.*** ####
+> #### ***6. launchs the listener at http://localhost:11434*** ####
+
 ---
 
 ##  2. System Requirements and Python Environment
